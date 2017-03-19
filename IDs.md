@@ -3,25 +3,26 @@
 - [Items](#items)
 - [Foods](#foods)
 - [Letters](#letters)
-
+- [Letter Blocks](#letter-blocks)
 ---
 ## Blocks:
 ```
-first:BlockChair
-first:BlockCheese
-first:BlockRuby
+first:block_chair
+first:block_cheese
+first:block_ruby
 ```
 ## Items:
 ```
-first:ItemRuby
+first:item_ruby
 ```
 ## Foods:
 ```
-first:FoodCheese
-first:FoodCheeseCookie
-first:FoodCracker
+first:food_cheese
+first:food_cheese_cookie
+first:food_cracker
 ```
 ## Letters:
+<!--
 ```
 first:ItemLetterA
 first:ItemLetterB
@@ -50,7 +51,9 @@ first:ItemLetterX
 first:ItemLetterY
 first:ItemLetterZ
 ```
+-->
 ## Letter Blocks:
+<!--
 ```
 first:BlockLetter
 first:BlockLetterOrange
@@ -81,4 +84,5 @@ first:LetterXOrange
 first:LetterYOrange
 first:LetterZOrange
 ```
+-->
 _(Phew! That was a bunch to type... 😒 )_
