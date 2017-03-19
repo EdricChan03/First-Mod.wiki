@@ -5,6 +5,4 @@ Welcome to the First-Mod wiki!
 
 This mod aims to add some stuff to Minecraft!
 
-Releases:
-
-_(COMING SOON)_
+[Releases](/releases)
