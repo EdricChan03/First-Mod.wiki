@@ -9,6 +9,8 @@ Minecraft Forge has MCP (Minecraft Coder Pack), produced by [ProfMobius](https:/
 
 **_Licensed with MIT._**
 ## Acknowledgements:
-`null`
+Thanks to the following websites for their tutorials on making custom items, blocks, crafting recipes etc.:
+- <http://couchdoescode.blogspot.sg>
+- [Modding Tutorials 1.9 & 1.10 - MrCrayfish](https://www.youtube.com/watch?v=jFBuf_aGmec&list=PLy11IosblXIH-OIKa5yYs-KEA2LCohV8g)
 
 **`Made With Markdown`**
