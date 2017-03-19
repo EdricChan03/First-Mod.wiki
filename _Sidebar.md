@@ -6,6 +6,7 @@
 * [YouTube](https://www.youtube.com/channel/UCr2qrcCxls5FnYXsNFtVEzw)
 * [Github](https://github.com/Chan4077)
 * [Pinterest](https://www.pinterest.com/edricchan1997)
+* [Reddit](https://reddit.com/Chan4077)
 
 ## Related Websites:
 * [My Blog](https://chanziyangedric.blogspot.sg)
