@@ -5,4 +5,4 @@ Welcome to the First-Mod wiki!
 
 This mod aims to add some stuff to Minecraft!
 
-[Releases](/releases)
+[Releases](/Chan4077/First-Mod/wiki/releases)
