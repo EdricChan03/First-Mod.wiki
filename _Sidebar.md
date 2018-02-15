@@ -1,8 +1,8 @@
 ## Follow me on:
 * [Twitter](https://twitter.com/Chan4077)
 * [Facebook](https://facebook.com/Chan4077)
-* [Instagram](https://instagram.com/chanedric)
-* [Google+](https://plus.google.com/108173317645034603378)
+* [Instagram](https://instagram.com/edric.js)
+* [Google+](https://plus.google.com/+EdricChan03)
 * [YouTube](https://www.youtube.com/channel/UCr2qrcCxls5FnYXsNFtVEzw)
 * [Github](https://github.com/Chan4077)
 * [Pinterest](https://www.pinterest.com/edricchan1997)
